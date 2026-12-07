@@ -1,0 +1,41 @@
+darbas	Set up job	﻿2026-12-07T18:08:09.5912109Z Current runner version: '2.338.2'
+darbas	Set up job	2026-12-07T18:08:09.5933719Z ##[group]Runner Image Provisioner
+darbas	Set up job	2026-12-07T18:08:09.5934309Z Hosted Compute Agent
+darbas	Set up job	2026-12-07T18:08:09.5934881Z Version: 20261111.635
+darbas	Set up job	2026-12-07T18:08:09.5935312Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+darbas	Set up job	2026-12-07T18:08:09.5935765Z Build Date: 2026-11-11T01:49:01Z
+darbas	Set up job	2026-12-07T18:08:09.5936238Z Worker ID: {ec5adacc-0b28-4f33-a06d-c92004a2e7a7}
+darbas	Set up job	2026-12-07T18:08:09.5936665Z Region: centralus
+darbas	Set up job	2026-12-07T18:08:09.5937029Z Cloud: Azure
+darbas	Set up job	2026-12-07T18:08:09.5937372Z ##[endgroup]
+darbas	Set up job	2026-12-07T18:08:09.5938250Z ##[group]Operating System
+darbas	Set up job	2026-12-07T18:08:09.5938678Z Ubuntu
+darbas	Set up job	2026-12-07T18:08:09.5939009Z 26.04.1
+darbas	Set up job	2026-12-07T18:08:09.5939379Z LTS
+darbas	Set up job	2026-12-07T18:08:09.5939738Z ##[endgroup]
+darbas	Set up job	2026-12-07T18:08:09.5940082Z ##[group]Runner Image
+darbas	Set up job	2026-12-07T18:08:09.5940475Z Image: ubuntu-26.04
+darbas	Set up job	2026-12-07T18:08:09.5940823Z Version: 20261129.15.1
+darbas	Set up job	2026-12-07T18:08:09.5941466Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+darbas	Set up job	2026-12-07T18:08:09.5942616Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+darbas	Set up job	2026-12-07T18:08:09.5943252Z ##[endgroup]
+darbas	Set up job	2026-12-07T18:08:09.5944018Z ##[group]GITHUB_TOKEN Permissions
+darbas	Set up job	2026-12-07T18:08:09.5945569Z Contents: read
+darbas	Set up job	2026-12-07T18:08:09.5945987Z Metadata: read
+darbas	Set up job	2026-12-07T18:08:09.5946412Z Packages: read
+darbas	Set up job	2026-12-07T18:08:09.5946781Z ##[endgroup]
+darbas	Set up job	2026-12-07T18:08:09.5948533Z Secret source: Actions
+darbas	Set up job	2026-12-07T18:08:09.5949203Z Cache mode: write
+darbas	Set up job	2026-12-07T18:08:09.5949677Z Prepare workflow directory
+darbas	Set up job	2026-12-07T18:08:09.6209414Z Prepare all required actions
+darbas	Set up job	2026-12-07T18:08:09.6277684Z Complete job name: darbas
+darbas	Run whoami; pwd; ls -la	﻿2026-12-07T18:08:09.7157000Z ##[group]Run whoami; pwd; ls -la
+darbas	Run whoami; pwd; ls -la	2026-12-07T18:08:09.7157558Z [36;1mwhoami; pwd; ls -la[0m
+darbas	Run whoami; pwd; ls -la	2026-12-07T18:08:09.7474742Z shell: /usr/bin/bash -e {0}
+darbas	Run whoami; pwd; ls -la	2026-12-07T18:08:09.7475500Z ##[endgroup]
+darbas	Run whoami; pwd; ls -la	2026-12-07T18:08:09.7651084Z runner
+darbas	Run whoami; pwd; ls -la	2026-12-07T18:08:09.7651790Z /home/runner/work/actions-praktika/actions-praktika
+darbas	Run whoami; pwd; ls -la	2026-12-07T18:08:09.7680923Z total 8
+darbas	Run whoami; pwd; ls -la	2026-12-07T18:08:09.7681442Z drwxr-xr-x 2 runner runner 4096 Dec  7 18:08 .
+darbas	Run whoami; pwd; ls -la	2026-12-07T18:08:09.7681913Z drwxr-xr-x 3 runner runner 4096 Dec  7 18:08 ..
+darbas	Complete job	﻿2026-12-07T18:08:09.7813046Z Cleaning up orphan processes
