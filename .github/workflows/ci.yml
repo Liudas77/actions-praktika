@@ -7,5 +7,6 @@ jobs:
       -name: Parsisiusti repozitorija
        uses: actions/checkout@v6
       -name: Patikrinti sveikinimo skripta
-       run: .failai/pavyzdziai/sveikas-testas.sh
+       run: ./pavyzdziai/sveikas-testas.sh
+       working-directory: failai
 ~                                            
