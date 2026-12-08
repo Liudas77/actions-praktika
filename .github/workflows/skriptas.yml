@@ -11,10 +11,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
-      - run: ./failai/uzduotys/task1.sh
+      - run: ./failai/uzduotys/task2.sh
   task3:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
-      - run: ./failai/uzduotys/task1.sh
+      - run: ./failai/uzduotys/task3.sh
 
