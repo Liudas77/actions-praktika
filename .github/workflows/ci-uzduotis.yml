@@ -1,0 +1,16 @@
+name: Prekiu ir vaisiu testai
+on: push
+jobs:
+  testai:
+    runs-on: ubuntu-latest
+    steps:
+      - name: parsisiusti repozitorija
+        uses: actions/checkout@v6
+
+      - name: Prekiu testai
+        run: ./prekes-testas.sh
+        working-directory: failai/prekes
+
+      - name: Vaisiu testai
+        run: ./vaisiai-testas.sh
+        working-directory: failai/vaisiai
