@@ -9,7 +9,7 @@ aplankas="$1"
 failas1="$2"
 failas2="$3"
 
-if [ -d "$aplankas" ] && [ -f "$aplankas/$failas1" ] && [ -f "$aplankas/nustatymai.txt" ]; then
+if [ -d "$aplankas" ] && [ -f "$aplankas/$failas1" ] && [ -f "$aplankas/$failas2" ]; then
 	echo "Projektas paruostas"
 	exit 0
 else
