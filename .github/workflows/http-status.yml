@@ -1,6 +1,7 @@
 name: HTTP statuso patikra
-on: push
-
+on:
+  push:
+  pull_request:
 
 jobs:
   testas:
@@ -9,7 +10,7 @@ jobs:
       - name: Užkrauna repozitorijos failus
         uses: actions/checkout@v6
 
-
-      - name: Leidžiam testą   
-        run: ./failai/http-status-testas.sh
+      - name: Leidžiam testą
+        run: ./http-status-testas.sh
         working-directory: failai
+
