@@ -5,5 +5,7 @@ on:
     steps:
       - name: Uzkrauna repozitorijos failus 
         uses: actions/checkout@v6
+
+      - name: Leidziam testa
         run: ./http-status-testas.sh
         working-directory: failai
