@@ -11,5 +11,5 @@ jobs:
 
 
       - name: Leidžiam testą   
-        run: ./http-status-testas.sh
+        run: ./failai/http-status-testas.sh
         working-directory: failai
