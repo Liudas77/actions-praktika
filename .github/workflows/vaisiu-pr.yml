@@ -1,0 +1,15 @@
+name: Vaisiu PR patikra
+on:
+  push:
+
+jobs:
+  testas:
+    runs-on: ubuntu-latest
+    steps:
+      - name: uzkrauna repozitorijos failus
+      - uses: actions/checkout@v6
+          
+      - name: Leidziam testa
+        run: ./vaisiai-testas.sh
+        working-directory: failai/vaisiai
+~                                                
