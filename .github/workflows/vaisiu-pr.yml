@@ -1,0 +1,15 @@
+name: Vaisių testas
+
+on:
+  push:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Atsisiųsti kodą
+        uses: actions/checkout@v6
+
+      - name: Suteikti vykdymo teises ir paleisti testą
+        run: vaisiai-testas.sh
+        working-directory: failai/vaisiai
