@@ -17,4 +17,8 @@ else
   exit 1
 fi
 
-echo "Kodas: $PASS / $((PASS + FAIL))"
+echo "Kodas: $PASS / $((PASS + FAIL))"d
+
+if [ "$FAIL" -gt 0 ]; then
+	exit 1
+fi

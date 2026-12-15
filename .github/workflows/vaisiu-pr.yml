@@ -1,8 +1,14 @@
+<<<<<<< HEAD
 name: Vaisiu PR patikra
+=======
+name: Vaisių testas
+
+>>>>>>> origin/main
 on:
   push:
 
 jobs:
+<<<<<<< HEAD
   testas:
     runs-on: ubuntu-latest
     steps:
@@ -13,3 +19,14 @@ jobs:
         run: ./vaisiai-testas.sh
         working-directory: failai/vaisiai
 ~                                                
+=======
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Atsisiųsti kodą
+        uses: actions/checkout@v6
+
+      - name: Suteikti vykdymo teises ir paleisti testą
+        run: vaisiai-testas.sh
+        working-directory: failai/vaisiai
+>>>>>>> origin/main
