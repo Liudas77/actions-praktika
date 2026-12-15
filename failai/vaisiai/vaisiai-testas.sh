@@ -17,7 +17,18 @@ else
   exit 1
 fi
 
-echo "Kodas: $PASS / $((PASS + FAIL))"d
+echo "Kodas: $PASS / $((PASS + FAIL))"
+
+OUT=$("$S" Obuolys)
+KODAS=$?
+if [ "$OUT" == "Pasirinktas vaisius: Obuolys" ] && [ "$KODAS" -eq 0 ]; then
+  echo "✓ Vienas vaisius"
+  PASS=$((PASS + 1))
+else
+  echo "✗ Vienas vaisius (kodas $KODAS): $OUT"
+  FAIL=$((FAIL + 1))
+fi
+
 
 if [ "$FAIL" -gt 0 ]; then
 	exit 1
